@@ -1,4 +1,4 @@
-<h2>Terms</h2>
+<h2>SQLite Terminology</h2>
 
 [https://github.com/denqiu/holistic-framework-low-frequency-noise-reverberation/issues/5#issuecomment-2662086546](https://github.com/denqiu/holistic-framework-low-frequency-noise-reverberation/issues/5#issuecomment-2662086546)
 
