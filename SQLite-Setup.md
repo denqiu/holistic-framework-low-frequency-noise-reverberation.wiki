@@ -2,7 +2,7 @@
 
 [https://github.com/denqiu/holistic-framework-low-frequency-noise-reverberation/issues/5#issuecomment-2662086546](https://github.com/denqiu/holistic-framework-low-frequency-noise-reverberation/issues/5#issuecomment-2662086546)
 
-<h2>SQLite Migration</h2>
+<h2>SQLite Migration Setup</h2>
 
 [https://github.com/denqiu/holistic-framework-low-frequency-noise-reverberation/issues/5#issuecomment-2662182882](https://github.com/denqiu/holistic-framework-low-frequency-noise-reverberation/issues/5#issuecomment-2662182882)
 
